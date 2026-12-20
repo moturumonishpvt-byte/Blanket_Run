@@ -1,0 +1,20 @@
+version = 0.1
+
+[default.global.parameters]
+stack_name = "blanket-run-prod"
+region = "ap-southeast-2"
+
+[default.build.parameters]
+cached = true
+parallel = true
+
+[default.validate.parameters]
+lint = true
+
+[default.deploy.parameters]
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+resolve_s3 = true
+s3_prefix = "blanket-run-prod"
+# Provide your real frontend origin at deploy time:
+# sam deploy --parameter-overrides "AllowedOrigins=https://YOUR_ACTUAL_FRONTEND_DOMAIN"

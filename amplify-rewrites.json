@@ -1,0 +1,5 @@
+[
+  {"source": "/login", "target": "/index.html", "status": "200"},
+  {"source": "/app", "target": "/index.html", "status": "200"},
+  {"source": "/app/<*>", "target": "/index.html", "status": "200"}
+]
